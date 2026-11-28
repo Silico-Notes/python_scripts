@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.tsv
+*.csv
+*.gz
+*.pdf
+*.png
+*.xlsx
+.DS_Store
